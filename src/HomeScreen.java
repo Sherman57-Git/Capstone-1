@@ -70,8 +70,7 @@ public class HomeScreen {
     private static void displayLedger() {
         List<Transaction> transactions = transactionManager.readTransactions();
         Ledger leger = new Ledger(transactions);
-        leger.showMenu();
-
+         leger.showMenu();
     }
 }
 

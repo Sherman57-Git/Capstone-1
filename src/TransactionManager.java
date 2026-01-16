@@ -15,7 +15,6 @@ public class TransactionManager{
                 String[] transArr = transactionString.split("\\|");
                 Transaction trans = new Transaction(LocalDate.parse(transArr[0]), LocalTime.parse(transArr[1]), transArr[2], transArr[3], Double.parseDouble(transArr[4]));
                 transactions.add(trans);
-
             }
         }  catch (IOException e) {
             System.out.println("ERROR. Cannot read transactions: " + e.getMessage());
