@@ -5,7 +5,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class TransactionManager{
-    public final String fileName = ".idea/File/transactions.csv";
+    // public final String fileName = ".idea/File/transactions.csv";
+    public final String fileName = "transactions.csv";
     // Reading Transactions from a file
     public List<Transaction> readTransactions(){
         ArrayList<Transaction> transactions = new ArrayList<>();
